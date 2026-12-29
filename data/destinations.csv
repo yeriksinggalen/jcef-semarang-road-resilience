@@ -1,0 +1,54 @@
+id,name,category,lat,lon,snapLat,snapLon,snapM,source,sourceId,sourceUrl
+1,Kawasan Masjid Agung Semarang,budaya,-6.97264,110.42314,-6.9726139,110.4231374,2.9,SISParnas_DTW,95274,https://sisparnas.kemenpar.go.id/p/95274
+2,Semarang Art Contemporary Gallery,budaya,-6.96756,110.42827,-6.967604,110.4282618,4.948,SISParnas_DTW,88418,https://sisparnas.kemenpar.go.id/p/88418
+3,Puri Agung Girinata,budaya,-6.99923,110.41004,-6.9991704,110.4103895,39.163,SISParnas_DTW,43626,https://sisparnas.kemenpar.go.id/p/43626
+5,Stasiun Kereta Api Tawang,budaya,-6.9641258,110.4277247,-6.964051,110.4273337,43.976,OpenStreetMap_named_feature,node/12165656405,https://www.openstreetmap.org/node/12165656405
+6,Gereja Blenduk,budaya,-6.96813,110.42756,-6.9679515,110.4275201,20.22,SISParnas_DTW,88442,https://sisparnas.kemenpar.go.id/p/88442
+8,Kawasan Kota Lama,budaya,-6.96831,110.42788,-6.9683857,110.4277539,16.25,SISParnas_DTW,4760,https://sisparnas.kemenpar.go.id/p/4760
+9,Klenteng Tay Kak Sie,budaya,-6.97419,110.42787,-6.974054,110.4277495,20.081,SISParnas_DTW,4708,https://sisparnas.kemenpar.go.id/p/4708
+10,Kawasan Pecinan,budaya,-6.9748863,110.4251185,-6.9749106,110.4251023,3.228,OpenStreetMap_named_feature,node/9191751690,https://www.openstreetmap.org/node/9191751690
+15,Kawasan Kampung Batik,budaya,-6.96878,110.43201,-6.9688585,110.4316253,43.372,SISParnas_DTW,49246,https://sisparnas.kemenpar.go.id/p/49246
+17,Masjid Menara Jalan Layur,budaya,-6.966302,110.4223146,-6.9660926,110.4224803,29.512,OpenStreetMap_named_feature,way/568070965,https://www.openstreetmap.org/way/568070965
+18,Masjid Sekayu,budaya,-6.9813773,110.4159069,-6.9814004,110.4161987,32.334,OpenStreetMap_named_feature,way/342555181,https://www.openstreetmap.org/way/342555181
+20,Kawasan Tugu Muda,budaya,-6.98418,110.40956,-6.9845229,110.4097294,42.275,SISParnas_DTW,95056,https://sisparnas.kemenpar.go.id/p/95056
+21,Kawasan Lawang Sewu,budaya,-6.98421,110.41018,-6.9841695,110.4101817,4.481,SISParnas_DTW,4515,https://sisparnas.kemenpar.go.id/p/4515
+22,Kawasan Kampung Jawi,budaya,-7.02898,110.37754,-7.0288239,110.3776116,18.983,SISParnas_DTW,49267,https://sisparnas.kemenpar.go.id/p/49267
+24,Gereja Katedral,budaya,-6.9854612,110.4099543,-6.9853273,110.4097894,23.471,OpenStreetMap_named_feature,way/112968772,https://www.openstreetmap.org/way/112968772
+25,Kawasan Candi Tugurejo,budaya,-6.9802289,110.3492707,-6.9802542,110.3488871,42.466,OpenStreetMap_named_feature,node/12551630301,https://www.openstreetmap.org/node/12551630301
+26,Kawasan Sam Poo Kong,budaya,-6.9959261,110.3983028,-6.9961954,110.3984866,36.035,OpenStreetMap_named_feature,way/572968702,https://www.openstreetmap.org/way/572968702
+27,Kawasan Tugu Soeharto,budaya,-7.0171581,110.3878092,-7.0170395,110.3881835,43.372,OpenStreetMap_named_feature,way/1092032925,https://www.openstreetmap.org/way/1092032925
+29,Kawasan Taman Budaya Raden Saleh (TBRS),budaya,-7.00286,110.4241,-7.0027783,110.4240359,11.476,SISParnas_DTW,4758,https://sisparnas.kemenpar.go.id/p/4758
+30,Makam Ki Ageng Pandanaran,budaya,-6.99107,110.4164,-6.990782,110.4163102,33.348,SISParnas_DTW,4699,https://sisparnas.kemenpar.go.id/p/4699
+32,Masjid Agung Jawa Tengah,budaya,-6.9836299,110.4455928,-6.9833645,110.4462513,78.433,OpenStreetMap_named_feature,way/573529590,https://www.openstreetmap.org/way/573529590
+34,Desa Wisata Wonolopo Mijen,budaya,-7.049157493002788,110.3129130576714,-7.0490684,110.3128215,14.116,SISParnas_Jadesta,156913,https://sisparnas.kemenpar.go.id/p/156913
+35,Desa Wisata Kandri,budaya,-7.056087,110.356505,-7.0560818,110.3563799,13.829,SISParnas_Jadesta,35438,https://sisparnas.kemenpar.go.id/p/35438
+40,Pagoda Avalokitesvara Watu Gong,budaya,-7.08657,110.4096,-7.0864145,110.4094823,21.552,SISParnas_DTW,4715,https://sisparnas.kemenpar.go.id/p/4715
+41,Vihara Mahavira,budaya,-6.9581546,110.3920267,-6.9581378,110.3922632,26.191,OpenStreetMap_named_feature,way/337946034,https://www.openstreetmap.org/way/337946034
+43,Kawasan Pasar Johar,budaya,-6.9725416,110.4247534,-6.9727592,110.4244584,40.504,OpenStreetMap_named_feature,way/565665945,https://www.openstreetmap.org/way/565665945
+45,Museum Mandala Bhakti,budaya,-6.9847963,110.4087995,-6.9844284,110.4090357,48.321,OpenStreetMap_named_feature,way/112968785,https://www.openstreetmap.org/way/112968785
+50,Puri Maerokoco,budaya,-6.96046,110.38795,-6.9605978,110.3880005,16.223,SISParnas_DTW,4500,https://sisparnas.kemenpar.go.id/p/4500
+51,Museum Ronggowarsito,budaya,-6.9858903,110.3840845,-6.9856095,110.3841823,32.869,OpenStreetMap_named_feature,way/302600688,https://www.openstreetmap.org/way/302600688
+327,Masjid Jamik Pekojan,religi,-6.9724442,110.4284282,-6.9726831,110.4281503,40.495,OpenStreetMap_named_feature,way/341989123,https://www.openstreetmap.org/way/341989123
+342,Klenteng Grajen,religi,-6.9791699,110.4308737,-6.9790994,110.4308836,7.87,OpenStreetMap_named_feature,way/563210581,https://www.openstreetmap.org/way/563210581
+345,Klenteng Hwie Tik Sie Bio,religi,-7.0064193,110.4397699,-7.0066362,110.4398317,24.931,OpenStreetMap_named_feature,way/338277687,https://www.openstreetmap.org/way/338277687
+350,Wisata religi Firdaus Fatimah Zahra,religi,-7.075,110.38282,-7.0750062,110.3829579,15.245,SISParnas_DTW,4426,https://sisparnas.kemenpar.go.id/p/4426
+367,Jungle Toon Water Park,buatan,-7.003685,110.386252,-7.0042093,110.386536,65.907,SISParnas_DTW,5892,https://sisparnas.kemenpar.go.id/p/5892
+368,Omah Herborist,buatan,-7.00564,110.35417,-7.0056025,110.353786,42.617,SISParnas_DTW,4508,https://sisparnas.kemenpar.go.id/p/4508
+371,Wisata Waduk Jatibarang,buatan,-7.0411124,110.3532819,-7.041362,110.3535655,41.744,OpenStreetMap_named_feature,way/1355215446,https://www.openstreetmap.org/way/1355215446
+374,Kampung Pelangi,buatan,-6.9878173,110.4085378,-6.9876861,110.4082282,37.147,OpenStreetMap_named_feature,node/5025494121,https://www.openstreetmap.org/node/5025494121
+376,Kolam Renang Gardenia,buatan,-7.02723,110.48689,-7.0271355,110.4867842,15.675,SISParnas_DTW,43648,https://sisparnas.kemenpar.go.id/p/43648
+434,Kawasan Simpang Lima,buatan,-6.99139,110.42241,-6.9913971,110.4225065,10.688,SISParnas_DTW,95196,https://sisparnas.kemenpar.go.id/p/95196
+437,Taman Margasatwa Semarang,buatan,-6.96916,110.28749,-6.9689572,110.2874598,22.667,SISParnas_DTW,4689,https://sisparnas.kemenpar.go.id/p/4689
+438,Taman Lalu Lintas,buatan,-6.9691142,110.2860966,-6.9695788,110.2859484,53.91,OpenStreetMap_named_feature,way/559621748,https://www.openstreetmap.org/way/559621748
+439,Kampung Wisata Taman Lele,buatan,-6.9861,110.34566,-6.9860974,110.3456303,3.293,SISParnas_DTW,4481,https://sisparnas.kemenpar.go.id/p/4481
+443,Taman Tabanas Gombel,buatan,-7.0387363,110.4211392,-7.0387326,110.4209916,16.307,OpenStreetMap_named_feature,way/555057810,https://www.openstreetmap.org/way/555057810
+453,Silayur Park,buatan,-7.00597,110.33963,-7.005782,110.3390689,65.37,SISParnas_DTW,49349,https://sisparnas.kemenpar.go.id/p/49349
+461,Kawasan Pantai Marina,alam,-6.95304,110.39189,-6.9529475,110.3918959,10.247,SISParnas_DTW,4762,https://sisparnas.kemenpar.go.id/p/4762
+463,Wisata Mayangsari,alam,-7.01884,110.38109,-7.018889,110.3812607,19.617,SISParnas_DTW,49343,https://sisparnas.kemenpar.go.id/p/49343
+464,Desa Wisata Jamalsari,alam,-7.035414,110.34231,-7.0352939,110.3423023,13.305,SISParnas_Jadesta,75353,https://sisparnas.kemenpar.go.id/p/75353
+466,Agrowisata Sodong,alam,-7.08428,110.33217,-7.0842591,110.3322192,5.904,SISParnas_DTW,87907,https://sisparnas.kemenpar.go.id/p/87907
+469,Desa Wisata Jatirejo,alam,-7.062328,110.347521,-7.0620261,110.3474934,33.515,SISParnas_Jadesta,156893,https://sisparnas.kemenpar.go.id/p/156893
+474,Hutan Tinjomoyo,alam,-7.02826,110.40153,-7.0282744,110.4015167,2.166,SISParnas_DTW,4452,https://sisparnas.kemenpar.go.id/p/4452
+479,Pantai Tirang,alam,-6.954,110.359,-6.9542262,110.3586276,48.143,SISParnas_DTW,4491,https://sisparnas.kemenpar.go.id/p/4491
+503,Dung Tungkul Meteseh,alam,-7.07577,110.46023,-7.0757329,110.4601908,5.964,SISParnas_DTW,49342,https://sisparnas.kemenpar.go.id/p/49342
+505,Brown Cayon,alam,-7.0563009,110.4872579,-7.05675,110.4874031,52.174,OpenStreetMap_named_feature,node/3916309676,https://www.openstreetmap.org/node/3916309676

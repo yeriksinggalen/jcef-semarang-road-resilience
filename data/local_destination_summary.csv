@@ -1,0 +1,531 @@
+hazard,variant,destination_id,destination_name,category,baseline_gateways,reachable_gateways,lost_gateways,median_paired_delay_s
+Banjir,any_high,1,Kawasan Masjid Agung Semarang,budaya,4,2,2,153.01469796369145
+Banjir,any_high,2,Semarang Art Contemporary Gallery,budaya,4,2,2,213.72619634637326
+Banjir,any_high,3,Puri Agung Girinata,budaya,4,2,2,80.53672565559475
+Banjir,any_high,5,Stasiun Kereta Api Tawang,budaya,3,0,3,
+Banjir,any_high,6,Gereja Blenduk,budaya,4,2,2,225.58880464238166
+Banjir,any_high,8,Kawasan Kota Lama,budaya,4,2,2,182.9824614205944
+Banjir,any_high,9,Klenteng Tay Kak Sie,budaya,4,2,2,153.2334080934264
+Banjir,any_high,10,Kawasan Pecinan,budaya,4,2,2,153.01469796369145
+Banjir,any_high,15,Kawasan Kampung Batik,budaya,4,2,2,153.23340809342636
+Banjir,any_high,17,Masjid Menara Jalan Layur,budaya,4,0,4,
+Banjir,any_high,18,Masjid Sekayu,budaya,4,2,2,132.50321354582354
+Banjir,any_high,20,Kawasan Tugu Muda,budaya,4,2,2,117.96892585704785
+Banjir,any_high,21,Kawasan Lawang Sewu,budaya,4,2,2,117.9689258570478
+Banjir,any_high,22,Kawasan Kampung Jawi,budaya,4,2,2,89.29067780196328
+Banjir,any_high,24,Gereja Katedral,budaya,4,2,2,117.96892585704757
+Banjir,any_high,25,Kawasan Candi Tugurejo,budaya,4,2,2,252.89091612002017
+Banjir,any_high,26,Kawasan Sam Poo Kong,budaya,4,2,2,80.53672565559464
+Banjir,any_high,27,Kawasan Tugu Soeharto,budaya,4,2,2,80.53672565559418
+Banjir,any_high,29,Kawasan Taman Budaya Raden Saleh (TBRS),budaya,4,2,2,80.53672565559441
+Banjir,any_high,30,Makam Ki Ageng Pandanaran,budaya,4,2,2,84.67158487204449
+Banjir,any_high,32,Masjid Agung Jawa Tengah,budaya,4,2,2,149.50416467794116
+Banjir,any_high,34,Desa Wisata Wonolopo Mijen,budaya,4,2,2,0
+Banjir,any_high,35,Desa Wisata Kandri,budaya,4,2,2,89.29067780196328
+Banjir,any_high,40,Pagoda Avalokitesvara Watu Gong,budaya,4,2,2,55.798711055341755
+Banjir,any_high,41,Vihara Mahavira,budaya,4,0,4,
+Banjir,any_high,43,Kawasan Pasar Johar,budaya,4,2,2,153.23340809342648
+Banjir,any_high,45,Museum Mandala Bhakti,budaya,4,2,2,91.28233239712847
+Banjir,any_high,50,Puri Maerokoco,budaya,4,0,4,
+Banjir,any_high,51,Museum Ronggowarsito,budaya,4,2,2,80.53672565559464
+Banjir,any_high,327,Masjid Jamik Pekojan,religi,4,2,2,153.23340809342642
+Banjir,any_high,342,Klenteng Grajen,religi,4,2,2,117.96892585704734
+Banjir,any_high,345,Klenteng Hwie Tik Sie Bio,religi,4,2,2,55.798711055341755
+Banjir,any_high,350,Wisata religi Firdaus Fatimah Zahra,religi,4,2,2,80.53672565559339
+Banjir,any_high,367,Jungle Toon Water Park,buatan,4,2,2,80.5367256555952
+Banjir,any_high,368,Omah Herborist,buatan,4,2,2,130.26429699175037
+Banjir,any_high,371,Wisata Waduk Jatibarang,buatan,4,2,2,89.29067780196328
+Banjir,any_high,374,Kampung Pelangi,buatan,4,2,2,80.53672565559475
+Banjir,any_high,376,Kolam Renang Gardenia,buatan,4,2,2,80.02288058412978
+Banjir,any_high,434,Kawasan Simpang Lima,buatan,4,2,2,116.14436944499641
+Banjir,any_high,437,Taman Margasatwa Semarang,buatan,4,2,2,92.66983578425936
+Banjir,any_high,438,Taman Lalu Lintas,buatan,4,2,2,87.65187173868003
+Banjir,any_high,439,Kampung Wisata Taman Lele,buatan,4,2,2,189.8879632953783
+Banjir,any_high,443,Taman Tabanas Gombel,buatan,4,2,2,55.798711055341755
+Banjir,any_high,453,Silayur Park,buatan,4,2,2,130.26429699174997
+Banjir,any_high,461,Kawasan Pantai Marina,alam,4,0,4,
+Banjir,any_high,463,Wisata Mayangsari,alam,4,0,4,
+Banjir,any_high,464,Desa Wisata Jamalsari,alam,4,2,2,72.92158497636069
+Banjir,any_high,466,Agrowisata Sodong,alam,4,2,2,0
+Banjir,any_high,469,Desa Wisata Jatirejo,alam,4,2,2,0.0010051871016685254
+Banjir,any_high,474,Hutan Tinjomoyo,alam,4,2,2,64.64846946568952
+Banjir,any_high,479,Pantai Tirang,alam,4,0,4,
+Banjir,any_high,503,Dung Tungkul Meteseh,alam,4,2,2,55.7987110553413
+Banjir,any_high,505,Brown Cayon,alam,4,2,2,55.7987110553413
+Banjir,high50_bridge_tunnel_included,1,Kawasan Masjid Agung Semarang,budaya,4,2,2,153.01469796369145
+Banjir,high50_bridge_tunnel_included,2,Semarang Art Contemporary Gallery,budaya,4,2,2,213.72619634637326
+Banjir,high50_bridge_tunnel_included,3,Puri Agung Girinata,budaya,4,2,2,80.53672565559475
+Banjir,high50_bridge_tunnel_included,5,Stasiun Kereta Api Tawang,budaya,3,0,3,
+Banjir,high50_bridge_tunnel_included,6,Gereja Blenduk,budaya,4,2,2,225.58880464238166
+Banjir,high50_bridge_tunnel_included,8,Kawasan Kota Lama,budaya,4,2,2,182.9824614205944
+Banjir,high50_bridge_tunnel_included,9,Klenteng Tay Kak Sie,budaya,4,2,2,153.2334080934264
+Banjir,high50_bridge_tunnel_included,10,Kawasan Pecinan,budaya,4,2,2,153.01469796369145
+Banjir,high50_bridge_tunnel_included,15,Kawasan Kampung Batik,budaya,4,2,2,153.23340809342636
+Banjir,high50_bridge_tunnel_included,17,Masjid Menara Jalan Layur,budaya,4,0,4,
+Banjir,high50_bridge_tunnel_included,18,Masjid Sekayu,budaya,4,2,2,132.50321354582354
+Banjir,high50_bridge_tunnel_included,20,Kawasan Tugu Muda,budaya,4,2,2,117.96892585704785
+Banjir,high50_bridge_tunnel_included,21,Kawasan Lawang Sewu,budaya,4,2,2,117.9689258570478
+Banjir,high50_bridge_tunnel_included,22,Kawasan Kampung Jawi,budaya,4,2,2,89.29067780196328
+Banjir,high50_bridge_tunnel_included,24,Gereja Katedral,budaya,4,2,2,117.96892585704757
+Banjir,high50_bridge_tunnel_included,25,Kawasan Candi Tugurejo,budaya,4,2,2,286.5748521107386
+Banjir,high50_bridge_tunnel_included,26,Kawasan Sam Poo Kong,budaya,4,2,2,80.53672565559464
+Banjir,high50_bridge_tunnel_included,27,Kawasan Tugu Soeharto,budaya,4,2,2,80.53672565559418
+Banjir,high50_bridge_tunnel_included,29,Kawasan Taman Budaya Raden Saleh (TBRS),budaya,4,2,2,80.53672565559441
+Banjir,high50_bridge_tunnel_included,30,Makam Ki Ageng Pandanaran,budaya,4,2,2,84.67158487204449
+Banjir,high50_bridge_tunnel_included,32,Masjid Agung Jawa Tengah,budaya,4,2,2,149.50416467794116
+Banjir,high50_bridge_tunnel_included,34,Desa Wisata Wonolopo Mijen,budaya,4,2,2,33.68393599071862
+Banjir,high50_bridge_tunnel_included,35,Desa Wisata Kandri,budaya,4,2,2,89.29067780196328
+Banjir,high50_bridge_tunnel_included,40,Pagoda Avalokitesvara Watu Gong,budaya,4,2,2,189.3633583684607
+Banjir,high50_bridge_tunnel_included,41,Vihara Mahavira,budaya,4,0,4,
+Banjir,high50_bridge_tunnel_included,43,Kawasan Pasar Johar,budaya,4,2,2,153.23340809342648
+Banjir,high50_bridge_tunnel_included,45,Museum Mandala Bhakti,budaya,4,2,2,91.28233239712847
+Banjir,high50_bridge_tunnel_included,50,Puri Maerokoco,budaya,4,0,4,
+Banjir,high50_bridge_tunnel_included,51,Museum Ronggowarsito,budaya,4,2,2,111.11775216071064
+Banjir,high50_bridge_tunnel_included,327,Masjid Jamik Pekojan,religi,4,2,2,153.23340809342642
+Banjir,high50_bridge_tunnel_included,342,Klenteng Grajen,religi,4,2,2,117.96892585704734
+Banjir,high50_bridge_tunnel_included,345,Klenteng Hwie Tik Sie Bio,religi,4,2,2,127.42911611974307
+Banjir,high50_bridge_tunnel_included,350,Wisata religi Firdaus Fatimah Zahra,religi,4,2,2,80.53672565559339
+Banjir,high50_bridge_tunnel_included,367,Jungle Toon Water Park,buatan,4,2,2,80.5367256555952
+Banjir,high50_bridge_tunnel_included,368,Omah Herborist,buatan,4,2,2,163.94823298246888
+Banjir,high50_bridge_tunnel_included,371,Wisata Waduk Jatibarang,buatan,4,2,2,89.29067780196328
+Banjir,high50_bridge_tunnel_included,374,Kampung Pelangi,buatan,4,2,2,80.53672565559475
+Banjir,high50_bridge_tunnel_included,376,Kolam Renang Gardenia,buatan,4,2,2,116.1443694449963
+Banjir,high50_bridge_tunnel_included,434,Kawasan Simpang Lima,buatan,4,2,2,116.14436944499641
+Banjir,high50_bridge_tunnel_included,437,Taman Margasatwa Semarang,buatan,4,2,2,126.35377177497787
+Banjir,high50_bridge_tunnel_included,438,Taman Lalu Lintas,buatan,4,2,2,121.33580772939854
+Banjir,high50_bridge_tunnel_included,439,Kampung Wisata Taman Lele,buatan,4,2,2,223.57189928609677
+Banjir,high50_bridge_tunnel_included,443,Taman Tabanas Gombel,buatan,4,2,2,189.3633583684607
+Banjir,high50_bridge_tunnel_included,453,Silayur Park,buatan,4,2,2,163.94823298246843
+Banjir,high50_bridge_tunnel_included,461,Kawasan Pantai Marina,alam,4,0,4,
+Banjir,high50_bridge_tunnel_included,463,Wisata Mayangsari,alam,4,0,4,
+Banjir,high50_bridge_tunnel_included,464,Desa Wisata Jamalsari,alam,4,2,2,72.92158497636069
+Banjir,high50_bridge_tunnel_included,466,Agrowisata Sodong,alam,4,2,2,32.30735219555106
+Banjir,high50_bridge_tunnel_included,469,Desa Wisata Jatirejo,alam,4,2,2,0.0010051871016685254
+Banjir,high50_bridge_tunnel_included,474,Hutan Tinjomoyo,alam,4,2,2,192.75463175190902
+Banjir,high50_bridge_tunnel_included,479,Pantai Tirang,alam,4,0,4,
+Banjir,high50_bridge_tunnel_included,503,Dung Tungkul Meteseh,alam,4,2,2,196.3010410338511
+Banjir,high50_bridge_tunnel_included,505,Brown Cayon,alam,4,2,2,138.8165936063033
+Banjir,high50_half_speed,1,Kawasan Masjid Agung Semarang,budaya,4,4,0,33.24484377085676
+Banjir,high50_half_speed,2,Semarang Art Contemporary Gallery,budaya,4,4,0,37.611785779752694
+Banjir,high50_half_speed,3,Puri Agung Girinata,budaya,4,4,0,32.224103458586285
+Banjir,high50_half_speed,5,Stasiun Kereta Api Tawang,budaya,3,3,0,58.82495678383134
+Banjir,high50_half_speed,6,Gereja Blenduk,budaya,4,4,0,37.611785779752736
+Banjir,high50_half_speed,8,Kawasan Kota Lama,budaya,4,4,0,29.925358115604453
+Banjir,high50_half_speed,9,Klenteng Tay Kak Sie,budaya,4,4,0,29.820640374335966
+Banjir,high50_half_speed,10,Kawasan Pecinan,budaya,4,4,0,33.244843770856704
+Banjir,high50_half_speed,15,Kawasan Kampung Batik,budaya,4,4,0,19.67324000709391
+Banjir,high50_half_speed,17,Masjid Menara Jalan Layur,budaya,4,4,0,97.63174941975667
+Banjir,high50_half_speed,18,Masjid Sekayu,budaya,4,4,0,33.244843770856704
+Banjir,high50_half_speed,20,Kawasan Tugu Muda,budaya,4,4,0,33.24484377085676
+Banjir,high50_half_speed,21,Kawasan Lawang Sewu,budaya,4,4,0,33.24484377085676
+Banjir,high50_half_speed,22,Kawasan Kampung Jawi,budaya,4,4,0,32.22410345858589
+Banjir,high50_half_speed,24,Gereja Katedral,budaya,4,4,0,33.244843770856704
+Banjir,high50_half_speed,25,Kawasan Candi Tugurejo,budaya,4,4,0,32.224103458586455
+Banjir,high50_half_speed,26,Kawasan Sam Poo Kong,budaya,4,4,0,32.22410345858623
+Banjir,high50_half_speed,27,Kawasan Tugu Soeharto,budaya,4,4,0,32.22410345858623
+Banjir,high50_half_speed,29,Kawasan Taman Budaya Raden Saleh (TBRS),budaya,4,4,0,18.652499694823746
+Banjir,high50_half_speed,30,Makam Ki Ageng Pandanaran,budaya,4,4,0,33.24484377085648
+Banjir,high50_half_speed,32,Masjid Agung Jawa Tengah,budaya,4,4,0,51.507270259772895
+Banjir,high50_half_speed,34,Desa Wisata Wonolopo Mijen,budaya,4,4,0,25.283331471743395
+Banjir,high50_half_speed,35,Desa Wisata Kandri,budaya,4,4,0,32.22410345858566
+Banjir,high50_half_speed,40,Pagoda Avalokitesvara Watu Gong,budaya,4,4,0,18.652499694823632
+Banjir,high50_half_speed,41,Vihara Mahavira,budaya,4,4,0,105.88808586319828
+Banjir,high50_half_speed,43,Kawasan Pasar Johar,budaya,4,4,0,33.244843770856846
+Banjir,high50_half_speed,45,Museum Mandala Bhakti,budaya,4,4,0,33.244843770856704
+Banjir,high50_half_speed,50,Puri Maerokoco,budaya,4,4,0,108.75759805158384
+Banjir,high50_half_speed,51,Museum Ronggowarsito,budaya,4,4,0,32.22410345858651
+Banjir,high50_half_speed,327,Masjid Jamik Pekojan,religi,4,4,0,29.820640374335994
+Banjir,high50_half_speed,342,Klenteng Grajen,religi,4,4,0,19.673240007093654
+Banjir,high50_half_speed,345,Klenteng Hwie Tik Sie Bio,religi,4,4,0,18.65249969482346
+Banjir,high50_half_speed,350,Wisata religi Firdaus Fatimah Zahra,religi,4,4,0,32.224103458586
+Banjir,high50_half_speed,367,Jungle Toon Water Park,buatan,4,4,0,32.22410345858623
+Banjir,high50_half_speed,368,Omah Herborist,buatan,4,4,0,32.2241034585868
+Banjir,high50_half_speed,371,Wisata Waduk Jatibarang,buatan,4,4,0,32.22410345858566
+Banjir,high50_half_speed,374,Kampung Pelangi,buatan,4,4,0,32.22410345858654
+Banjir,high50_half_speed,376,Kolam Renang Gardenia,buatan,4,4,0,32.892552834777234
+Banjir,high50_half_speed,434,Kawasan Simpang Lima,buatan,4,4,0,30.43045008214429
+Banjir,high50_half_speed,437,Taman Margasatwa Semarang,buatan,4,4,0,37.34774505865187
+Banjir,high50_half_speed,438,Taman Lalu Lintas,buatan,4,4,0,37.34774505865187
+Banjir,high50_half_speed,439,Kampung Wisata Taman Lele,buatan,4,4,0,32.22410345858651
+Banjir,high50_half_speed,443,Taman Tabanas Gombel,buatan,4,4,0,18.65249969482352
+Banjir,high50_half_speed,453,Silayur Park,buatan,4,4,0,32.22410345858651
+Banjir,high50_half_speed,461,Kawasan Pantai Marina,alam,4,4,0,67.60876746465772
+Banjir,high50_half_speed,463,Wisata Mayangsari,alam,4,4,0,44.79052723791153
+Banjir,high50_half_speed,464,Desa Wisata Jamalsari,alam,4,4,0,32.224103458586114
+Banjir,high50_half_speed,466,Agrowisata Sodong,alam,4,4,0,25.283331471743395
+Banjir,high50_half_speed,469,Desa Wisata Jatirejo,alam,4,4,0,25.284336658844154
+Banjir,high50_half_speed,474,Hutan Tinjomoyo,alam,4,4,0,18.65249969482352
+Banjir,high50_half_speed,479,Pantai Tirang,alam,4,4,0,100.4957554717414
+Banjir,high50_half_speed,503,Dung Tungkul Meteseh,alam,4,4,0,18.65249969482352
+Banjir,high50_half_speed,505,Brown Cayon,alam,4,4,0,31.87181252250707
+Banjir,main_high50,1,Kawasan Masjid Agung Semarang,budaya,4,2,2,153.01469796369145
+Banjir,main_high50,2,Semarang Art Contemporary Gallery,budaya,4,2,2,213.72619634637326
+Banjir,main_high50,3,Puri Agung Girinata,budaya,4,2,2,80.53672565559475
+Banjir,main_high50,5,Stasiun Kereta Api Tawang,budaya,3,0,3,
+Banjir,main_high50,6,Gereja Blenduk,budaya,4,2,2,225.58880464238166
+Banjir,main_high50,8,Kawasan Kota Lama,budaya,4,2,2,182.9824614205944
+Banjir,main_high50,9,Klenteng Tay Kak Sie,budaya,4,2,2,153.2334080934264
+Banjir,main_high50,10,Kawasan Pecinan,budaya,4,2,2,153.01469796369145
+Banjir,main_high50,15,Kawasan Kampung Batik,budaya,4,2,2,153.23340809342636
+Banjir,main_high50,17,Masjid Menara Jalan Layur,budaya,4,0,4,
+Banjir,main_high50,18,Masjid Sekayu,budaya,4,2,2,132.50321354582354
+Banjir,main_high50,20,Kawasan Tugu Muda,budaya,4,2,2,117.96892585704785
+Banjir,main_high50,21,Kawasan Lawang Sewu,budaya,4,2,2,117.9689258570478
+Banjir,main_high50,22,Kawasan Kampung Jawi,budaya,4,2,2,89.29067780196328
+Banjir,main_high50,24,Gereja Katedral,budaya,4,2,2,117.96892585704757
+Banjir,main_high50,25,Kawasan Candi Tugurejo,budaya,4,2,2,252.89091612002017
+Banjir,main_high50,26,Kawasan Sam Poo Kong,budaya,4,2,2,80.53672565559464
+Banjir,main_high50,27,Kawasan Tugu Soeharto,budaya,4,2,2,80.53672565559418
+Banjir,main_high50,29,Kawasan Taman Budaya Raden Saleh (TBRS),budaya,4,2,2,80.53672565559441
+Banjir,main_high50,30,Makam Ki Ageng Pandanaran,budaya,4,2,2,84.67158487204449
+Banjir,main_high50,32,Masjid Agung Jawa Tengah,budaya,4,2,2,149.50416467794116
+Banjir,main_high50,34,Desa Wisata Wonolopo Mijen,budaya,4,2,2,0
+Banjir,main_high50,35,Desa Wisata Kandri,budaya,4,2,2,89.29067780196328
+Banjir,main_high50,40,Pagoda Avalokitesvara Watu Gong,budaya,4,2,2,55.798711055341755
+Banjir,main_high50,41,Vihara Mahavira,budaya,4,0,4,
+Banjir,main_high50,43,Kawasan Pasar Johar,budaya,4,2,2,153.23340809342648
+Banjir,main_high50,45,Museum Mandala Bhakti,budaya,4,2,2,91.28233239712847
+Banjir,main_high50,50,Puri Maerokoco,budaya,4,0,4,
+Banjir,main_high50,51,Museum Ronggowarsito,budaya,4,2,2,80.53672565559464
+Banjir,main_high50,327,Masjid Jamik Pekojan,religi,4,2,2,153.23340809342642
+Banjir,main_high50,342,Klenteng Grajen,religi,4,2,2,117.96892585704734
+Banjir,main_high50,345,Klenteng Hwie Tik Sie Bio,religi,4,2,2,55.798711055341755
+Banjir,main_high50,350,Wisata religi Firdaus Fatimah Zahra,religi,4,2,2,80.53672565559339
+Banjir,main_high50,367,Jungle Toon Water Park,buatan,4,2,2,80.5367256555952
+Banjir,main_high50,368,Omah Herborist,buatan,4,2,2,130.26429699175037
+Banjir,main_high50,371,Wisata Waduk Jatibarang,buatan,4,2,2,89.29067780196328
+Banjir,main_high50,374,Kampung Pelangi,buatan,4,2,2,80.53672565559475
+Banjir,main_high50,376,Kolam Renang Gardenia,buatan,4,2,2,80.02288058412978
+Banjir,main_high50,434,Kawasan Simpang Lima,buatan,4,2,2,116.14436944499641
+Banjir,main_high50,437,Taman Margasatwa Semarang,buatan,4,2,2,92.66983578425936
+Banjir,main_high50,438,Taman Lalu Lintas,buatan,4,2,2,87.65187173868003
+Banjir,main_high50,439,Kampung Wisata Taman Lele,buatan,4,2,2,189.8879632953783
+Banjir,main_high50,443,Taman Tabanas Gombel,buatan,4,2,2,55.798711055341755
+Banjir,main_high50,453,Silayur Park,buatan,4,2,2,130.26429699174997
+Banjir,main_high50,461,Kawasan Pantai Marina,alam,4,0,4,
+Banjir,main_high50,463,Wisata Mayangsari,alam,4,0,4,
+Banjir,main_high50,464,Desa Wisata Jamalsari,alam,4,2,2,72.92158497636069
+Banjir,main_high50,466,Agrowisata Sodong,alam,4,2,2,0
+Banjir,main_high50,469,Desa Wisata Jatirejo,alam,4,2,2,0.0010051871016685254
+Banjir,main_high50,474,Hutan Tinjomoyo,alam,4,2,2,64.64846946568952
+Banjir,main_high50,479,Pantai Tirang,alam,4,0,4,
+Banjir,main_high50,503,Dung Tungkul Meteseh,alam,4,2,2,55.7987110553413
+Banjir,main_high50,505,Brown Cayon,alam,4,2,2,55.7987110553413
+Banjir,moderate_high50,1,Kawasan Masjid Agung Semarang,budaya,4,0,4,
+Banjir,moderate_high50,2,Semarang Art Contemporary Gallery,budaya,4,0,4,
+Banjir,moderate_high50,3,Puri Agung Girinata,budaya,4,1,3,312.37890517393635
+Banjir,moderate_high50,5,Stasiun Kereta Api Tawang,budaya,3,0,3,
+Banjir,moderate_high50,6,Gereja Blenduk,budaya,4,0,4,
+Banjir,moderate_high50,8,Kawasan Kota Lama,budaya,4,0,4,
+Banjir,moderate_high50,9,Klenteng Tay Kak Sie,budaya,4,0,4,
+Banjir,moderate_high50,10,Kawasan Pecinan,budaya,4,0,4,
+Banjir,moderate_high50,15,Kawasan Kampung Batik,budaya,4,0,4,
+Banjir,moderate_high50,17,Masjid Menara Jalan Layur,budaya,4,0,4,
+Banjir,moderate_high50,18,Masjid Sekayu,budaya,4,1,3,604.0448220152555
+Banjir,moderate_high50,20,Kawasan Tugu Muda,budaya,4,1,3,583.1843385720234
+Banjir,moderate_high50,21,Kawasan Lawang Sewu,budaya,4,1,3,583.1843385720233
+Banjir,moderate_high50,22,Kawasan Kampung Jawi,budaya,4,1,3,540.5149423178273
+Banjir,moderate_high50,24,Gereja Katedral,budaya,4,1,3,583.1843385720229
+Banjir,moderate_high50,25,Kawasan Candi Tugurejo,budaya,4,1,3,641.3987541417778
+Banjir,moderate_high50,26,Kawasan Sam Poo Kong,budaya,4,1,3,616.5895763875619
+Banjir,moderate_high50,27,Kawasan Tugu Soeharto,budaya,4,1,3,345.38577795929314
+Banjir,moderate_high50,29,Kawasan Taman Budaya Raden Saleh (TBRS),budaya,4,1,3,231.84035571761865
+Banjir,moderate_high50,30,Makam Ki Ageng Pandanaran,budaya,4,1,3,487.39738363371976
+Banjir,moderate_high50,32,Masjid Agung Jawa Tengah,budaya,4,1,3,318.0693645111767
+Banjir,moderate_high50,34,Desa Wisata Wonolopo Mijen,budaya,4,1,3,806.2480336394669
+Banjir,moderate_high50,35,Desa Wisata Kandri,budaya,4,1,3,702.3088713669586
+Banjir,moderate_high50,40,Pagoda Avalokitesvara Watu Gong,budaya,4,1,3,111.59742211068351
+Banjir,moderate_high50,41,Vihara Mahavira,budaya,4,0,4,
+Banjir,moderate_high50,43,Kawasan Pasar Johar,budaya,4,0,4,
+Banjir,moderate_high50,45,Museum Mandala Bhakti,budaya,4,1,3,529.8111516521847
+Banjir,moderate_high50,50,Puri Maerokoco,budaya,4,0,4,
+Banjir,moderate_high50,51,Museum Ronggowarsito,budaya,4,1,3,887.9559169468085
+Banjir,moderate_high50,327,Masjid Jamik Pekojan,religi,4,0,4,
+Banjir,moderate_high50,342,Klenteng Grajen,religi,4,1,3,314.98366212998917
+Banjir,moderate_high50,345,Klenteng Hwie Tik Sie Bio,religi,4,1,3,111.59742211068351
+Banjir,moderate_high50,350,Wisata religi Firdaus Fatimah Zahra,religi,4,1,3,345.38577795929064
+Banjir,moderate_high50,367,Jungle Toon Water Park,buatan,4,1,3,681.2709211245442
+Banjir,moderate_high50,368,Omah Herborist,buatan,4,1,3,641.3987541417773
+Banjir,moderate_high50,371,Wisata Waduk Jatibarang,buatan,4,1,3,702.3088713669599
+Banjir,moderate_high50,374,Kampung Pelangi,buatan,4,1,3,508.3199381691172
+Banjir,moderate_high50,376,Kolam Renang Gardenia,buatan,4,1,3,250.78835850232053
+Banjir,moderate_high50,434,Kawasan Simpang Lima,buatan,4,0,4,
+Banjir,moderate_high50,437,Taman Margasatwa Semarang,buatan,4,1,3,0
+Banjir,moderate_high50,438,Taman Lalu Lintas,buatan,4,1,3,0
+Banjir,moderate_high50,439,Kampung Wisata Taman Lele,buatan,4,1,3,641.398754141778
+Banjir,moderate_high50,443,Taman Tabanas Gombel,buatan,4,1,3,111.59742211068351
+Banjir,moderate_high50,453,Silayur Park,buatan,4,1,3,641.3987541417758
+Banjir,moderate_high50,461,Kawasan Pantai Marina,alam,4,0,4,
+Banjir,moderate_high50,463,Wisata Mayangsari,alam,4,0,4,
+Banjir,moderate_high50,464,Desa Wisata Jamalsari,alam,4,1,3,641.3987541417755
+Banjir,moderate_high50,466,Agrowisata Sodong,alam,4,1,3,704.1305001786845
+Banjir,moderate_high50,469,Desa Wisata Jatirejo,alam,4,1,3,641.3987541417725
+Banjir,moderate_high50,474,Hutan Tinjomoyo,alam,4,1,3,111.59742211068351
+Banjir,moderate_high50,479,Pantai Tirang,alam,4,0,4,
+Banjir,moderate_high50,503,Dung Tungkul Meteseh,alam,4,1,3,111.5974221106826
+Banjir,moderate_high50,505,Brown Cayon,alam,4,1,3,231.08473849106986
+Rob,any_high,1,Kawasan Masjid Agung Semarang,budaya,4,3,1,0
+Rob,any_high,2,Semarang Art Contemporary Gallery,budaya,4,3,1,0
+Rob,any_high,3,Puri Agung Girinata,budaya,4,3,1,0
+Rob,any_high,5,Stasiun Kereta Api Tawang,budaya,3,2,1,0
+Rob,any_high,6,Gereja Blenduk,budaya,4,3,1,0
+Rob,any_high,8,Kawasan Kota Lama,budaya,4,3,1,0
+Rob,any_high,9,Klenteng Tay Kak Sie,budaya,4,3,1,0
+Rob,any_high,10,Kawasan Pecinan,budaya,4,3,1,0
+Rob,any_high,15,Kawasan Kampung Batik,budaya,4,3,1,0
+Rob,any_high,17,Masjid Menara Jalan Layur,budaya,4,3,1,0
+Rob,any_high,18,Masjid Sekayu,budaya,4,3,1,0
+Rob,any_high,20,Kawasan Tugu Muda,budaya,4,3,1,0
+Rob,any_high,21,Kawasan Lawang Sewu,budaya,4,3,1,0
+Rob,any_high,22,Kawasan Kampung Jawi,budaya,4,3,1,0
+Rob,any_high,24,Gereja Katedral,budaya,4,3,1,0
+Rob,any_high,25,Kawasan Candi Tugurejo,budaya,4,3,1,0
+Rob,any_high,26,Kawasan Sam Poo Kong,budaya,4,3,1,0
+Rob,any_high,27,Kawasan Tugu Soeharto,budaya,4,3,1,0
+Rob,any_high,29,Kawasan Taman Budaya Raden Saleh (TBRS),budaya,4,3,1,0
+Rob,any_high,30,Makam Ki Ageng Pandanaran,budaya,4,3,1,0
+Rob,any_high,32,Masjid Agung Jawa Tengah,budaya,4,3,1,0
+Rob,any_high,34,Desa Wisata Wonolopo Mijen,budaya,4,3,1,0
+Rob,any_high,35,Desa Wisata Kandri,budaya,4,3,1,0
+Rob,any_high,40,Pagoda Avalokitesvara Watu Gong,budaya,4,3,1,0
+Rob,any_high,41,Vihara Mahavira,budaya,4,3,1,56.98102897766478
+Rob,any_high,43,Kawasan Pasar Johar,budaya,4,3,1,0
+Rob,any_high,45,Museum Mandala Bhakti,budaya,4,3,1,0
+Rob,any_high,50,Puri Maerokoco,budaya,4,3,1,56.98102897766478
+Rob,any_high,51,Museum Ronggowarsito,budaya,4,3,1,0
+Rob,any_high,327,Masjid Jamik Pekojan,religi,4,3,1,0
+Rob,any_high,342,Klenteng Grajen,religi,4,3,1,0
+Rob,any_high,345,Klenteng Hwie Tik Sie Bio,religi,4,3,1,0
+Rob,any_high,350,Wisata religi Firdaus Fatimah Zahra,religi,4,3,1,0
+Rob,any_high,367,Jungle Toon Water Park,buatan,4,3,1,0
+Rob,any_high,368,Omah Herborist,buatan,4,3,1,0
+Rob,any_high,371,Wisata Waduk Jatibarang,buatan,4,3,1,0
+Rob,any_high,374,Kampung Pelangi,buatan,4,3,1,0
+Rob,any_high,376,Kolam Renang Gardenia,buatan,4,3,1,0
+Rob,any_high,434,Kawasan Simpang Lima,buatan,4,3,1,0
+Rob,any_high,437,Taman Margasatwa Semarang,buatan,4,3,1,0
+Rob,any_high,438,Taman Lalu Lintas,buatan,4,3,1,0
+Rob,any_high,439,Kampung Wisata Taman Lele,buatan,4,3,1,0
+Rob,any_high,443,Taman Tabanas Gombel,buatan,4,3,1,0
+Rob,any_high,453,Silayur Park,buatan,4,3,1,0
+Rob,any_high,461,Kawasan Pantai Marina,alam,4,0,4,
+Rob,any_high,463,Wisata Mayangsari,alam,4,3,1,0
+Rob,any_high,464,Desa Wisata Jamalsari,alam,4,3,1,0
+Rob,any_high,466,Agrowisata Sodong,alam,4,3,1,0
+Rob,any_high,469,Desa Wisata Jatirejo,alam,4,3,1,0
+Rob,any_high,474,Hutan Tinjomoyo,alam,4,3,1,0
+Rob,any_high,479,Pantai Tirang,alam,4,0,4,
+Rob,any_high,503,Dung Tungkul Meteseh,alam,4,3,1,0
+Rob,any_high,505,Brown Cayon,alam,4,3,1,0
+Rob,high50_bridge_tunnel_included,1,Kawasan Masjid Agung Semarang,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,2,Semarang Art Contemporary Gallery,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,3,Puri Agung Girinata,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,5,Stasiun Kereta Api Tawang,budaya,3,2,1,0
+Rob,high50_bridge_tunnel_included,6,Gereja Blenduk,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,8,Kawasan Kota Lama,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,9,Klenteng Tay Kak Sie,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,10,Kawasan Pecinan,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,15,Kawasan Kampung Batik,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,17,Masjid Menara Jalan Layur,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,18,Masjid Sekayu,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,20,Kawasan Tugu Muda,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,21,Kawasan Lawang Sewu,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,22,Kawasan Kampung Jawi,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,24,Gereja Katedral,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,25,Kawasan Candi Tugurejo,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,26,Kawasan Sam Poo Kong,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,27,Kawasan Tugu Soeharto,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,29,Kawasan Taman Budaya Raden Saleh (TBRS),budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,30,Makam Ki Ageng Pandanaran,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,32,Masjid Agung Jawa Tengah,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,34,Desa Wisata Wonolopo Mijen,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,35,Desa Wisata Kandri,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,40,Pagoda Avalokitesvara Watu Gong,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,41,Vihara Mahavira,budaya,4,3,1,56.98102897766478
+Rob,high50_bridge_tunnel_included,43,Kawasan Pasar Johar,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,45,Museum Mandala Bhakti,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,50,Puri Maerokoco,budaya,4,3,1,56.98102897766478
+Rob,high50_bridge_tunnel_included,51,Museum Ronggowarsito,budaya,4,3,1,0
+Rob,high50_bridge_tunnel_included,327,Masjid Jamik Pekojan,religi,4,3,1,0
+Rob,high50_bridge_tunnel_included,342,Klenteng Grajen,religi,4,3,1,0
+Rob,high50_bridge_tunnel_included,345,Klenteng Hwie Tik Sie Bio,religi,4,3,1,0
+Rob,high50_bridge_tunnel_included,350,Wisata religi Firdaus Fatimah Zahra,religi,4,3,1,0
+Rob,high50_bridge_tunnel_included,367,Jungle Toon Water Park,buatan,4,3,1,0
+Rob,high50_bridge_tunnel_included,368,Omah Herborist,buatan,4,3,1,0
+Rob,high50_bridge_tunnel_included,371,Wisata Waduk Jatibarang,buatan,4,3,1,0
+Rob,high50_bridge_tunnel_included,374,Kampung Pelangi,buatan,4,3,1,0
+Rob,high50_bridge_tunnel_included,376,Kolam Renang Gardenia,buatan,4,3,1,0
+Rob,high50_bridge_tunnel_included,434,Kawasan Simpang Lima,buatan,4,3,1,0
+Rob,high50_bridge_tunnel_included,437,Taman Margasatwa Semarang,buatan,4,3,1,0
+Rob,high50_bridge_tunnel_included,438,Taman Lalu Lintas,buatan,4,3,1,0
+Rob,high50_bridge_tunnel_included,439,Kampung Wisata Taman Lele,buatan,4,3,1,0
+Rob,high50_bridge_tunnel_included,443,Taman Tabanas Gombel,buatan,4,3,1,0
+Rob,high50_bridge_tunnel_included,453,Silayur Park,buatan,4,3,1,0
+Rob,high50_bridge_tunnel_included,461,Kawasan Pantai Marina,alam,4,0,4,
+Rob,high50_bridge_tunnel_included,463,Wisata Mayangsari,alam,4,3,1,0
+Rob,high50_bridge_tunnel_included,464,Desa Wisata Jamalsari,alam,4,3,1,0
+Rob,high50_bridge_tunnel_included,466,Agrowisata Sodong,alam,4,3,1,0
+Rob,high50_bridge_tunnel_included,469,Desa Wisata Jatirejo,alam,4,3,1,0
+Rob,high50_bridge_tunnel_included,474,Hutan Tinjomoyo,alam,4,3,1,0
+Rob,high50_bridge_tunnel_included,479,Pantai Tirang,alam,4,0,4,
+Rob,high50_bridge_tunnel_included,503,Dung Tungkul Meteseh,alam,4,3,1,0
+Rob,high50_bridge_tunnel_included,505,Brown Cayon,alam,4,3,1,0
+Rob,high50_half_speed,1,Kawasan Masjid Agung Semarang,budaya,4,4,0,0
+Rob,high50_half_speed,2,Semarang Art Contemporary Gallery,budaya,4,4,0,0
+Rob,high50_half_speed,3,Puri Agung Girinata,budaya,4,4,0,0
+Rob,high50_half_speed,5,Stasiun Kereta Api Tawang,budaya,3,3,0,0
+Rob,high50_half_speed,6,Gereja Blenduk,budaya,4,4,0,0
+Rob,high50_half_speed,8,Kawasan Kota Lama,budaya,4,4,0,0
+Rob,high50_half_speed,9,Klenteng Tay Kak Sie,budaya,4,4,0,0
+Rob,high50_half_speed,10,Kawasan Pecinan,budaya,4,4,0,0
+Rob,high50_half_speed,15,Kawasan Kampung Batik,budaya,4,4,0,0
+Rob,high50_half_speed,17,Masjid Menara Jalan Layur,budaya,4,4,0,2.8012842753364424
+Rob,high50_half_speed,18,Masjid Sekayu,budaya,4,4,0,0
+Rob,high50_half_speed,20,Kawasan Tugu Muda,budaya,4,4,0,0
+Rob,high50_half_speed,21,Kawasan Lawang Sewu,budaya,4,4,0,0
+Rob,high50_half_speed,22,Kawasan Kampung Jawi,budaya,4,4,0,0
+Rob,high50_half_speed,24,Gereja Katedral,budaya,4,4,0,0
+Rob,high50_half_speed,25,Kawasan Candi Tugurejo,budaya,4,4,0,0
+Rob,high50_half_speed,26,Kawasan Sam Poo Kong,budaya,4,4,0,0
+Rob,high50_half_speed,27,Kawasan Tugu Soeharto,budaya,4,4,0,0
+Rob,high50_half_speed,29,Kawasan Taman Budaya Raden Saleh (TBRS),budaya,4,4,0,0
+Rob,high50_half_speed,30,Makam Ki Ageng Pandanaran,budaya,4,4,0,0
+Rob,high50_half_speed,32,Masjid Agung Jawa Tengah,budaya,4,4,0,0
+Rob,high50_half_speed,34,Desa Wisata Wonolopo Mijen,budaya,4,4,0,0
+Rob,high50_half_speed,35,Desa Wisata Kandri,budaya,4,4,0,0
+Rob,high50_half_speed,40,Pagoda Avalokitesvara Watu Gong,budaya,4,4,0,0
+Rob,high50_half_speed,41,Vihara Mahavira,budaya,4,4,0,159.23532085564307
+Rob,high50_half_speed,43,Kawasan Pasar Johar,budaya,4,4,0,0
+Rob,high50_half_speed,45,Museum Mandala Bhakti,budaya,4,4,0,0
+Rob,high50_half_speed,50,Puri Maerokoco,budaya,4,4,0,159.23532085564295
+Rob,high50_half_speed,51,Museum Ronggowarsito,budaya,4,4,0,0
+Rob,high50_half_speed,327,Masjid Jamik Pekojan,religi,4,4,0,0
+Rob,high50_half_speed,342,Klenteng Grajen,religi,4,4,0,0
+Rob,high50_half_speed,345,Klenteng Hwie Tik Sie Bio,religi,4,4,0,0
+Rob,high50_half_speed,350,Wisata religi Firdaus Fatimah Zahra,religi,4,4,0,0
+Rob,high50_half_speed,367,Jungle Toon Water Park,buatan,4,4,0,0
+Rob,high50_half_speed,368,Omah Herborist,buatan,4,4,0,0
+Rob,high50_half_speed,371,Wisata Waduk Jatibarang,buatan,4,4,0,0
+Rob,high50_half_speed,374,Kampung Pelangi,buatan,4,4,0,0
+Rob,high50_half_speed,376,Kolam Renang Gardenia,buatan,4,4,0,0
+Rob,high50_half_speed,434,Kawasan Simpang Lima,buatan,4,4,0,0
+Rob,high50_half_speed,437,Taman Margasatwa Semarang,buatan,4,4,0,0
+Rob,high50_half_speed,438,Taman Lalu Lintas,buatan,4,4,0,0
+Rob,high50_half_speed,439,Kampung Wisata Taman Lele,buatan,4,4,0,0
+Rob,high50_half_speed,443,Taman Tabanas Gombel,buatan,4,4,0,0
+Rob,high50_half_speed,453,Silayur Park,buatan,4,4,0,0
+Rob,high50_half_speed,461,Kawasan Pantai Marina,alam,4,4,0,222.57734168541685
+Rob,high50_half_speed,463,Wisata Mayangsari,alam,4,4,0,0
+Rob,high50_half_speed,464,Desa Wisata Jamalsari,alam,4,4,0,0
+Rob,high50_half_speed,466,Agrowisata Sodong,alam,4,4,0,0
+Rob,high50_half_speed,469,Desa Wisata Jatirejo,alam,4,4,0,0
+Rob,high50_half_speed,474,Hutan Tinjomoyo,alam,4,4,0,0
+Rob,high50_half_speed,479,Pantai Tirang,alam,4,4,0,103.348946995711
+Rob,high50_half_speed,503,Dung Tungkul Meteseh,alam,4,4,0,0
+Rob,high50_half_speed,505,Brown Cayon,alam,4,4,0,0
+Rob,main_high50,1,Kawasan Masjid Agung Semarang,budaya,4,3,1,0
+Rob,main_high50,2,Semarang Art Contemporary Gallery,budaya,4,3,1,0
+Rob,main_high50,3,Puri Agung Girinata,budaya,4,3,1,0
+Rob,main_high50,5,Stasiun Kereta Api Tawang,budaya,3,2,1,0
+Rob,main_high50,6,Gereja Blenduk,budaya,4,3,1,0
+Rob,main_high50,8,Kawasan Kota Lama,budaya,4,3,1,0
+Rob,main_high50,9,Klenteng Tay Kak Sie,budaya,4,3,1,0
+Rob,main_high50,10,Kawasan Pecinan,budaya,4,3,1,0
+Rob,main_high50,15,Kawasan Kampung Batik,budaya,4,3,1,0
+Rob,main_high50,17,Masjid Menara Jalan Layur,budaya,4,3,1,0
+Rob,main_high50,18,Masjid Sekayu,budaya,4,3,1,0
+Rob,main_high50,20,Kawasan Tugu Muda,budaya,4,3,1,0
+Rob,main_high50,21,Kawasan Lawang Sewu,budaya,4,3,1,0
+Rob,main_high50,22,Kawasan Kampung Jawi,budaya,4,3,1,0
+Rob,main_high50,24,Gereja Katedral,budaya,4,3,1,0
+Rob,main_high50,25,Kawasan Candi Tugurejo,budaya,4,3,1,0
+Rob,main_high50,26,Kawasan Sam Poo Kong,budaya,4,3,1,0
+Rob,main_high50,27,Kawasan Tugu Soeharto,budaya,4,3,1,0
+Rob,main_high50,29,Kawasan Taman Budaya Raden Saleh (TBRS),budaya,4,3,1,0
+Rob,main_high50,30,Makam Ki Ageng Pandanaran,budaya,4,3,1,0
+Rob,main_high50,32,Masjid Agung Jawa Tengah,budaya,4,3,1,0
+Rob,main_high50,34,Desa Wisata Wonolopo Mijen,budaya,4,3,1,0
+Rob,main_high50,35,Desa Wisata Kandri,budaya,4,3,1,0
+Rob,main_high50,40,Pagoda Avalokitesvara Watu Gong,budaya,4,3,1,0
+Rob,main_high50,41,Vihara Mahavira,budaya,4,3,1,56.98102897766478
+Rob,main_high50,43,Kawasan Pasar Johar,budaya,4,3,1,0
+Rob,main_high50,45,Museum Mandala Bhakti,budaya,4,3,1,0
+Rob,main_high50,50,Puri Maerokoco,budaya,4,3,1,56.98102897766478
+Rob,main_high50,51,Museum Ronggowarsito,budaya,4,3,1,0
+Rob,main_high50,327,Masjid Jamik Pekojan,religi,4,3,1,0
+Rob,main_high50,342,Klenteng Grajen,religi,4,3,1,0
+Rob,main_high50,345,Klenteng Hwie Tik Sie Bio,religi,4,3,1,0
+Rob,main_high50,350,Wisata religi Firdaus Fatimah Zahra,religi,4,3,1,0
+Rob,main_high50,367,Jungle Toon Water Park,buatan,4,3,1,0
+Rob,main_high50,368,Omah Herborist,buatan,4,3,1,0
+Rob,main_high50,371,Wisata Waduk Jatibarang,buatan,4,3,1,0
+Rob,main_high50,374,Kampung Pelangi,buatan,4,3,1,0
+Rob,main_high50,376,Kolam Renang Gardenia,buatan,4,3,1,0
+Rob,main_high50,434,Kawasan Simpang Lima,buatan,4,3,1,0
+Rob,main_high50,437,Taman Margasatwa Semarang,buatan,4,3,1,0
+Rob,main_high50,438,Taman Lalu Lintas,buatan,4,3,1,0
+Rob,main_high50,439,Kampung Wisata Taman Lele,buatan,4,3,1,0
+Rob,main_high50,443,Taman Tabanas Gombel,buatan,4,3,1,0
+Rob,main_high50,453,Silayur Park,buatan,4,3,1,0
+Rob,main_high50,461,Kawasan Pantai Marina,alam,4,0,4,
+Rob,main_high50,463,Wisata Mayangsari,alam,4,3,1,0
+Rob,main_high50,464,Desa Wisata Jamalsari,alam,4,3,1,0
+Rob,main_high50,466,Agrowisata Sodong,alam,4,3,1,0
+Rob,main_high50,469,Desa Wisata Jatirejo,alam,4,3,1,0
+Rob,main_high50,474,Hutan Tinjomoyo,alam,4,3,1,0
+Rob,main_high50,479,Pantai Tirang,alam,4,0,4,
+Rob,main_high50,503,Dung Tungkul Meteseh,alam,4,3,1,0
+Rob,main_high50,505,Brown Cayon,alam,4,3,1,0
+Rob,moderate_high50,1,Kawasan Masjid Agung Semarang,budaya,4,2,2,20.511484417867905
+Rob,moderate_high50,2,Semarang Art Contemporary Gallery,budaya,4,2,2,81.22298280054972
+Rob,moderate_high50,3,Puri Agung Girinata,budaya,4,2,2,0
+Rob,moderate_high50,5,Stasiun Kereta Api Tawang,budaya,3,0,3,
+Rob,moderate_high50,6,Gereja Blenduk,budaya,4,0,4,
+Rob,moderate_high50,8,Kawasan Kota Lama,budaya,4,2,2,50.47924787477085
+Rob,moderate_high50,9,Klenteng Tay Kak Sie,budaya,4,2,2,20.73019454760285
+Rob,moderate_high50,10,Kawasan Pecinan,budaya,4,2,2,20.511484417867905
+Rob,moderate_high50,15,Kawasan Kampung Batik,budaya,4,2,2,20.73019454760282
+Rob,moderate_high50,17,Masjid Menara Jalan Layur,budaya,4,0,4,
+Rob,moderate_high50,18,Masjid Sekayu,budaya,4,2,2,0
+Rob,moderate_high50,20,Kawasan Tugu Muda,budaya,4,2,2,0
+Rob,moderate_high50,21,Kawasan Lawang Sewu,budaya,4,2,2,0
+Rob,moderate_high50,22,Kawasan Kampung Jawi,budaya,4,2,2,0
+Rob,moderate_high50,24,Gereja Katedral,budaya,4,2,2,0
+Rob,moderate_high50,25,Kawasan Candi Tugurejo,budaya,4,2,2,0
+Rob,moderate_high50,26,Kawasan Sam Poo Kong,budaya,4,2,2,0
+Rob,moderate_high50,27,Kawasan Tugu Soeharto,budaya,4,2,2,0
+Rob,moderate_high50,29,Kawasan Taman Budaya Raden Saleh (TBRS),budaya,4,2,2,0
+Rob,moderate_high50,30,Makam Ki Ageng Pandanaran,budaya,4,2,2,0
+Rob,moderate_high50,32,Masjid Agung Jawa Tengah,budaya,4,2,2,31.535238820893824
+Rob,moderate_high50,34,Desa Wisata Wonolopo Mijen,budaya,4,2,2,0
+Rob,moderate_high50,35,Desa Wisata Kandri,budaya,4,2,2,0
+Rob,moderate_high50,40,Pagoda Avalokitesvara Watu Gong,budaya,4,2,2,0
+Rob,moderate_high50,41,Vihara Mahavira,budaya,4,0,4,
+Rob,moderate_high50,43,Kawasan Pasar Johar,budaya,4,2,2,20.73019454760292
+Rob,moderate_high50,45,Museum Mandala Bhakti,budaya,4,2,2,0
+Rob,moderate_high50,50,Puri Maerokoco,budaya,4,0,4,
+Rob,moderate_high50,51,Museum Ronggowarsito,budaya,4,2,2,0
+Rob,moderate_high50,327,Masjid Jamik Pekojan,religi,4,2,2,20.730194547602878
+Rob,moderate_high50,342,Klenteng Grajen,religi,4,2,2,0
+Rob,moderate_high50,345,Klenteng Hwie Tik Sie Bio,religi,4,2,2,0
+Rob,moderate_high50,350,Wisata religi Firdaus Fatimah Zahra,religi,4,2,2,0
+Rob,moderate_high50,367,Jungle Toon Water Park,buatan,4,2,2,0
+Rob,moderate_high50,368,Omah Herborist,buatan,4,2,2,0
+Rob,moderate_high50,371,Wisata Waduk Jatibarang,buatan,4,2,2,0
+Rob,moderate_high50,374,Kampung Pelangi,buatan,4,2,2,0
+Rob,moderate_high50,376,Kolam Renang Gardenia,buatan,4,2,2,0
+Rob,moderate_high50,434,Kawasan Simpang Lima,buatan,4,2,2,0
+Rob,moderate_high50,437,Taman Margasatwa Semarang,buatan,4,2,2,0
+Rob,moderate_high50,438,Taman Lalu Lintas,buatan,4,2,2,0
+Rob,moderate_high50,439,Kampung Wisata Taman Lele,buatan,4,2,2,0
+Rob,moderate_high50,443,Taman Tabanas Gombel,buatan,4,2,2,0
+Rob,moderate_high50,453,Silayur Park,buatan,4,2,2,0
+Rob,moderate_high50,461,Kawasan Pantai Marina,alam,4,0,4,
+Rob,moderate_high50,463,Wisata Mayangsari,alam,4,2,2,0
+Rob,moderate_high50,464,Desa Wisata Jamalsari,alam,4,2,2,0
+Rob,moderate_high50,466,Agrowisata Sodong,alam,4,2,2,0
+Rob,moderate_high50,469,Desa Wisata Jatirejo,alam,4,2,2,0
+Rob,moderate_high50,474,Hutan Tinjomoyo,alam,4,2,2,0
+Rob,moderate_high50,479,Pantai Tirang,alam,4,0,4,
+Rob,moderate_high50,503,Dung Tungkul Meteseh,alam,4,2,2,0
+Rob,moderate_high50,505,Brown Cayon,alam,4,2,2,0

@@ -1,0 +1,41 @@
+hazard,variant,gateway_id,gateway_name,baseline_OD,reachable,lost,delayed,median_paired_delay_s,median_paired_detour_m
+Banjir,any_high,G01,Stasiun Semarang Tawang,52,0,52,0,,
+Banjir,any_high,G02,Stasiun Semarang Poncol,53,46,7,13,0,0
+Banjir,any_high,G03,Terminal Tipe A Mangkang,53,46,7,42,178.58135560392657,4013.676255792401
+Banjir,any_high,G04,Pelabuhan Penumpang Tanjung Emas,53,0,53,0,,
+Banjir,high50_bridge_tunnel_included,G01,Stasiun Semarang Tawang,52,0,52,0,,
+Banjir,high50_bridge_tunnel_included,G02,Stasiun Semarang Poncol,53,46,7,20,0,0
+Banjir,high50_bridge_tunnel_included,G03,Terminal Tipe A Mangkang,53,46,7,42,235.9378517140949,4548.60214014875
+Banjir,high50_bridge_tunnel_included,G04,Pelabuhan Penumpang Tanjung Emas,53,0,53,0,,
+Banjir,high50_half_speed,G01,Stasiun Semarang Tawang,52,52,0,52,50.56666294348625,440.05757515700236
+Banjir,high50_half_speed,G02,Stasiun Semarang Poncol,53,53,0,20,0,0
+Banjir,high50_half_speed,G03,Terminal Tipe A Mangkang,53,53,0,49,13.881543973686803,0
+Banjir,high50_half_speed,G04,Pelabuhan Penumpang Tanjung Emas,53,53,0,53,326.54505635511305,0
+Banjir,main_high50,G01,Stasiun Semarang Tawang,52,0,52,0,,
+Banjir,main_high50,G02,Stasiun Semarang Poncol,53,46,7,13,0,0
+Banjir,main_high50,G03,Terminal Tipe A Mangkang,53,46,7,42,178.58135560392657,4013.676255792401
+Banjir,main_high50,G04,Pelabuhan Penumpang Tanjung Emas,53,0,53,0,,
+Banjir,moderate_high50,G01,Stasiun Semarang Tawang,52,0,52,0,,
+Banjir,moderate_high50,G02,Stasiun Semarang Poncol,53,0,53,0,,
+Banjir,moderate_high50,G03,Terminal Tipe A Mangkang,53,36,17,34,535.163046985006,6734.221904789976
+Banjir,moderate_high50,G04,Pelabuhan Penumpang Tanjung Emas,53,0,53,0,,
+Rob,any_high,G01,Stasiun Semarang Tawang,52,50,2,3,0,0
+Rob,any_high,G02,Stasiun Semarang Poncol,53,51,2,2,0,0
+Rob,any_high,G03,Terminal Tipe A Mangkang,53,51,2,0,0,0
+Rob,any_high,G04,Pelabuhan Penumpang Tanjung Emas,53,0,53,0,,
+Rob,high50_bridge_tunnel_included,G01,Stasiun Semarang Tawang,52,50,2,3,0,0
+Rob,high50_bridge_tunnel_included,G02,Stasiun Semarang Poncol,53,51,2,2,0,0
+Rob,high50_bridge_tunnel_included,G03,Terminal Tipe A Mangkang,53,51,2,0,0,0
+Rob,high50_bridge_tunnel_included,G04,Pelabuhan Penumpang Tanjung Emas,53,0,53,0,,
+Rob,high50_half_speed,G01,Stasiun Semarang Tawang,52,52,0,5,0,0
+Rob,high50_half_speed,G02,Stasiun Semarang Poncol,53,53,0,4,0,0
+Rob,high50_half_speed,G03,Terminal Tipe A Mangkang,53,53,0,2,0,0
+Rob,high50_half_speed,G04,Pelabuhan Penumpang Tanjung Emas,53,53,0,53,411.3041425017285,0
+Rob,main_high50,G01,Stasiun Semarang Tawang,52,50,2,3,0,0
+Rob,main_high50,G02,Stasiun Semarang Poncol,53,51,2,2,0,0
+Rob,main_high50,G03,Terminal Tipe A Mangkang,53,51,2,0,0,0
+Rob,main_high50,G04,Pelabuhan Penumpang Tanjung Emas,53,0,53,0,,
+Rob,moderate_high50,G01,Stasiun Semarang Tawang,52,0,52,0,,
+Rob,moderate_high50,G02,Stasiun Semarang Poncol,53,46,7,9,0,0
+Rob,moderate_high50,G03,Terminal Tipe A Mangkang,53,46,7,2,0,0
+Rob,moderate_high50,G04,Pelabuhan Penumpang Tanjung Emas,53,0,53,0,,
