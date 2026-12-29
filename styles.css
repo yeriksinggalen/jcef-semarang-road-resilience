@@ -23,3 +23,5 @@
 
 /* Long interpretive prose: justify with left-aligned last line; retain title, label and control alignment. */
 .prose-justified,#event-context td:nth-child(n+2){text-align:justify;text-align-last:left;hyphens:auto;overflow-wrap:break-word;}
+
+.hero-visual img[src*="gemini-hero"]{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.hero-visual .illustration-credit{display:block;font-size:.77rem;line-height:1.45;font-weight:600;letter-spacing:0;padding:12px 15px;color:#405d61}.illustration-credit a{display:inline-block;margin-top:4px;text-underline-offset:3px}
