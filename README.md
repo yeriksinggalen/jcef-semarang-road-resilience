@@ -14,3 +14,8 @@ The 18 GloFAS variants contain 3,798 OD-scenario rows including 12 strict-access
 
 ## Interactive geography and third-party portal
 The geographic explorer uses locally vendored Leaflet 1.9.4 (BSD 2-Clause, included license). The live viewer loads OpenStreetMap Standard only on entering the map viewport; tile provider serves current display tiles directly, at subdued 48% opacity. No proxy, tile cache in repository, or offline tile download. Offline geometry remains usable if tiles fail; scenario statuses are destination-level modeled access, not road closures. Google Satellite is available only through the official Google Maps context link. The separately activated official PantauBanjir portal iframe comes directly from the municipality; no stream endpoints, captured frames or raw hazard data are stored. Actual availability is controlled by provider, with direct external portal link retained.
+
+
+## Public evidence compendium
+
+[Preview and freely download the public appendix PDF](appendix/public-evidence-compendium.pdf). It maps appendix categories to public source-derived outputs; the original confidential reviewer files and protected third-party evidence are excluded.
